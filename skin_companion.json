@@ -20,6 +20,20 @@
   "paid": {
     "releases": [
        {
+  "version": "2.1.2",
+  "changelog": "# Fixes\n- Rev lights (digital_instruments.ini LEDs) no longer stay dark after a skin change.",
+  "min_csp_build": 3493,
+  "min_csp_label": "0.3.0-preview11",
+  "recommended_csp_build": 4261,
+  "recommended_csp_label": "0.3.0-preview728",
+  "sources": [
+    {
+      "type": "Patreon",
+      "url": "https://www.patreon.com/ligneel/posts/skin-companion-2-174017332"
+    }
+  ]
+},
+       {
         "version": "2.1.1",
         "changelog": "# Online\n- Skins should no longer be held by mistake: CSP reported the wrong speed for stationary cars. Cars in the pit box are never held for speed unless they are part of a race (just to be safe).\n- Some changes to better be compatible with older versions of the app\n- The first skin received from each car after joining is always applied (60 s window after joining a server)\n- Possibly more robust data exchange between clients\n# Debug\n- Some improvements to the online tab\n- More useful logs",
         "min_csp_build": 3493,
@@ -47,6 +61,7 @@
           }
         ]
       }
+     
     ]
   }
 }
